@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zack Miller | Personal Portfolio</title>
+<meta name="description" content="Zack Miller, environmental scientist and Duke MEM student. Critical mineral supply chains, GIS, air quality and ecology.">
+<link rel="canonical" href="https://zackmiller.work/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zackmiller.work/">
+<meta property="og:title" content="Zack Miller | Personal Portfolio">
+<meta property="og:description" content="Environmental scientist and Duke MEM student mapping the path materials take from the ground to the factory.">
+<meta property="og:image" content="https://zackmiller.work/files/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zack Miller, environmental scientist. A geologic column of semesters beside his name.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0C0E'/%3E%3Crect x='6' y='6' width='20' height='20' fill='%23C8FF00'/%3E%3Cpath d='M9 12.5h14M9 18.5h14' stroke='%230B0C0E' stroke-width='2'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Zack Miller","alternateName":"Zachary Miller","url":"https://zackmiller.work/","jobTitle":"Research Assistant, Critical Minerals","affiliation":{"@type":"CollegeOrUniversity","name":"Duke University, Nicholas School of the Environment"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of North Carolina at Chapel Hill"},"sameAs":["https://www.linkedin.com/in/zmiller31","https://github.com/Z-Miller-0"]}</script>
+<script>(function(){var r=document.documentElement,t="dark",f="on";try{t=localStorage.getItem("theme")||"dark";if(t==="light")t="paper";if(t!=="paper"&&t!=="auto")t="dark";f=localStorage.getItem("fx")==="off"?"off":"on"}catch(e){}r.setAttribute("data-theme",t);r.setAttribute("data-fx",f)})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Graphic realism: a sci-fi industrial look, built to the GR-WEB-001 style guide.
+   Near-black neutrals carry the page, Acid is the one lead signal, Cryo the one support signal.
+   Layout idea is unchanged: a geologic column. Semesters stack as strata, youngest on top, with pre-Duke
+   work as bedrock, and each layer's pattern repeats as a band beside that semester's work. */
+:root {
+  /* primitives */
+  --void: #0B0C0E; --carbon: #141619; --graphite: #23272B; --gunmetal: #3A3F45;
+  --steel: #6B7178; --fog: #A3A9AF; --bone: #E8E6DF;
+  --acid: #C8FF00; --cryo: #00E1FF;
+  --acid-ink: #4A6600; --cryo-ink: #006B7A;
+  /* semantic: dark (default) */
+  --bg: var(--void); --surface-1: var(--carbon); --surface-2: var(--graphite);
+  --border: var(--gunmetal); --border-strong: var(--steel);
+  --text: var(--bone); --text-2: var(--fog); --text-off: var(--steel);
+  --accent: var(--acid); --on-accent: var(--void); --accent-text: var(--acid);
+  --support: var(--cryo); --on-support: var(--void); --link: var(--cryo); --focus: var(--acid);
+  --glass: rgb(20 22 25 / .62); --scrim: rgb(11 12 14 / .8); --dots: rgb(232 230 223 / .07);
+  --l-shale: #181b1e; --l-sand: #1c1f22; --l-lime: #171a1d; --l-silt: #1b1d20; --l-bed: #202428; --l-fill: var(--steel);
+  /* type */
+  --f-display: "Chakra Petch", "Arial Narrow", system-ui, sans-serif;
+  --f-wide: "Archivo", "Arial Black", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --f-body: "Archivo", system-ui, sans-serif;
+  --t-mega: clamp(3.5rem, 2rem + 7vw, 9rem);
+  --t-d1: clamp(2.75rem, 1.8rem + 4.2vw, 5.5rem);
+  --t-h1: clamp(2rem, 1.5rem + 2.2vw, 3.5rem);
+  --t-h2: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --t-h3: clamp(1.125rem, 1rem + .5vw, 1.375rem);
+  --t-lede: clamp(1.125rem, 1rem + .4vw, 1.375rem);
+  --t-body: clamp(1rem, .96rem + .2vw, 1.0625rem);
+  --t-label: .75rem; --t-micro: .6875rem;
+  /* space, shape, motion */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px;
+  --cut-sm: 8px; --cut-md: 10px; --cut-lg: 24px;
+  --d-instant: 80ms; --d-fast: 140ms; --d-base: 220ms; --d-slow: 360ms;
+  --e-snap: cubic-bezier(.2, .9, .1, 1); --e-mech: cubic-bezier(.7, 0, .3, 1);
+  --margin: 16px; --head-h: 56px;
+  color-scheme: dark;
+}
+:root[data-theme="paper"] {
+  --bg: var(--bone); --surface-1: #F4F2EC; --surface-2: #D9D6CD;
+  --border: #B8B5AC; --border-strong: #8C8F93;
+  --text: var(--void); --text-2: #43474C; --text-off: var(--steel);
+  --accent-text: var(--acid-ink); --support: var(--cryo-ink); --on-support: #FFFFFF; --link: var(--cryo-ink); --focus: var(--void);
+  --glass: rgb(244 242 236 / .72); --scrim: rgb(11 12 14 / .55); --dots: rgb(11 12 14 / .08);
+  --l-shale: #dcd9d0; --l-sand: #e2dfd6; --l-lime: #d6d3ca; --l-silt: #dedbd2; --l-bed: #cfccc3; --l-fill: #6B7178;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="auto"] {
+    --bg: var(--bone); --surface-1: #F4F2EC; --surface-2: #D9D6CD;
+    --border: #B8B5AC; --border-strong: #8C8F93;
+    --text: var(--void); --text-2: #43474C; --text-off: var(--steel);
+    --accent-text: var(--acid-ink); --support: var(--cryo-ink); --on-support: #FFFFFF; --link: var(--cryo-ink); --focus: var(--void);
+    --glass: rgb(244 242 236 / .72); --scrim: rgb(11 12 14 / .55); --dots: rgb(11 12 14 / .08);
+    --l-shale: #dcd9d0; --l-sand: #e2dfd6; --l-lime: #d6d3ca; --l-silt: #dedbd2; --l-bed: #cfccc3; --l-fill: #6B7178;
+    color-scheme: light;
+  }
+}
+@media (prefers-contrast: more) {
+  :root { --text-2: var(--text); --border: var(--border-strong); }
+}
+@media (min-width: 600px) { :root { --margin: 24px; } }
+@media (min-width: 900px) { :root { --margin: 40px; --head-h: 64px; } }
+@media (min-width: 1200px) { :root { --margin: 64px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--head-h) + 16px); }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--f-body); font-size: var(--t-body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+[hidden] { display: none !important; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { max-width: calc(1312px + 2 * var(--margin)); margin: 0 auto; padding-inline: max(var(--margin), env(safe-area-inset-left, 0px)) max(var(--margin), env(safe-area-inset-right, 0px)); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: 16px; top: -60px; z-index: 50; padding: 10px 14px; background: var(--accent); color: var(--on-accent); font: 600 .875rem/1 var(--f-display); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+.skip:focus { top: 8px; }
+
+/* Text registers */
+.label { font-family: var(--f-mono); font-weight: 500; font-size: var(--t-label); line-height: 1.3; letter-spacing: .14em; text-transform: uppercase; }
+.micro { font-family: var(--f-mono); font-size: var(--t-micro); line-height: 1.3; letter-spacing: .16em; text-transform: uppercase; color: var(--text-off); }
+.lede { font-size: var(--t-lede); line-height: 1.45; }
+
+/* Shape: 45 degree chamfers. clip-path hides outlines, so focus uses an inset ring. */
+.cut, .cut-sm { --c: var(--cut-md); clip-path: polygon(0 0, calc(100% - var(--c)) 0, 100% var(--c), 100% 100%, var(--c) 100%, 0 calc(100% - var(--c))); }
+.cut-sm { --c: var(--cut-sm); clip-path: polygon(0 0, calc(100% - var(--c)) 0, 100% var(--c), 100% 100%, 0 100%); }
+.cut:focus-visible, .cut-sm:focus-visible { outline: none; box-shadow: inset 0 0 0 2px var(--focus); }
+
+/* D-03 barcode */
+.barcode { display: block; height: 28px; width: 150px; max-width: 100%; color: var(--text);
+  background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px, currentColor 4px 5px, transparent 5px 8px, currentColor 8px 11px, transparent 11px 12px, currentColor 12px 13px, transparent 13px 17px); }
+
+/* System strip and header */
+.sys-strip { background: var(--surface-1); border-bottom: 1px solid var(--border); }
+.sys-strip .wrap { display: flex; justify-content: space-between; gap: 4px 24px; padding-block: 6px; flex-wrap: wrap; }
+.sys-strip b { color: var(--accent-text); font-weight: 400; }
+.site-head { position: sticky; top: 0; z-index: 30; background: var(--glass); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); }
+.site-head .wrap { display: flex; align-items: center; gap: 0 24px; min-height: var(--head-h); flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 700 1rem/1 var(--f-display); letter-spacing: .12em; text-transform: uppercase; }
+.emblem { width: 22px; height: 22px; flex: none; background:
+  linear-gradient(var(--void) 0 0) 50% 34% / 70% 2px no-repeat,
+  linear-gradient(var(--void) 0 0) 50% 64% / 70% 2px no-repeat, var(--acid); }
+.site-head nav { display: flex; gap: 4px 22px; margin-left: auto; flex-wrap: wrap; }
+.site-head nav a { display: inline-flex; align-items: center; gap: 7px; min-height: var(--head-h); color: var(--text-2); text-decoration: none; font: 600 .875rem/1 var(--f-display); letter-spacing: .12em; text-transform: uppercase; box-shadow: inset 0 -2px 0 transparent; transition: color var(--d-instant) linear; }
+.site-head nav a .n { font: 500 var(--t-micro)/1 var(--f-mono); color: var(--text-off); letter-spacing: .1em; }
+.site-head nav a:hover { color: var(--text); }
+.site-head nav a.active { color: var(--text); box-shadow: inset 0 -2px 0 var(--accent); }
+.controls { display: flex; gap: 6px; }
+.ctl { min-height: 32px; padding: 0 10px; border: 1px solid var(--border); background: transparent; color: var(--text-2); cursor: pointer; font-family: var(--f-mono); font-weight: 500; font-size: var(--t-label); letter-spacing: .1em; text-transform: uppercase; transition: background var(--d-instant) linear, color var(--d-instant) linear; }
+.ctl:hover { background: var(--surface-2); color: var(--text); }
+.ctl span { color: var(--text); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 40px; padding: 0 20px; border: 1px solid var(--text-2); background: transparent; color: var(--text); text-decoration: none; cursor: pointer; font: 600 .875rem/1 var(--f-display); letter-spacing: .12em; text-transform: uppercase; transition: background var(--d-fast) var(--e-snap), color var(--d-fast) var(--e-snap), border-color var(--d-fast) var(--e-snap); }
+.btn:hover { background: var(--text); color: var(--bg); border-color: var(--text); }
+.btn:active { transform: translateY(1px); }
+.btn.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.btn.primary:hover { background: #FFFFFF; border-color: #FFFFFF; color: var(--void); }
+.btn svg { width: 14px; height: 14px; flex: none; }
+.btn .chev { font-family: var(--f-mono); font-size: .75rem; letter-spacing: 0; }
+.links { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Status tags: always the word, color is never the only signal */
+.status { display: inline-block; flex: none; padding: 5px 7px; font-family: var(--f-mono); font-weight: 500; font-size: var(--t-label); line-height: 1; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; border: 1px solid transparent; }
+.status.s-complete, .status.s-open { background: var(--acid); color: var(--void); }
+.status.s-progress { background: var(--support); color: var(--on-support); }
+.status.s-planned { color: var(--text-2); border: 1px dashed var(--border-strong); }
+.s-complete { --bar: var(--acid); }
+.s-progress { --bar: var(--support); }
+.s-planned { --bar: var(--steel); }
+
+/* Section header row (R8): index, mono label, hairline to the right edge */
+.sec-head { display: flex; align-items: center; gap: var(--s-4); color: var(--text-2); }
+.sec-head .idx { color: var(--accent-text); }
+.sec-head::after { content: ""; flex: 1; height: 1px; background: var(--border); transform-origin: left; }
+:root[data-fx="on"] .sec-head::after { transform: scaleX(0); transition: transform var(--d-slow) var(--e-mech); }
+:root[data-fx="on"] .sec-head.in::after { transform: scaleX(1); }
+.section { padding-block: clamp(48px, 6vw, 96px); border-top: 1px solid var(--border); }
+.section-head { display: flex; align-items: end; justify-content: space-between; gap: var(--s-4) var(--s-7); flex-wrap: wrap; margin: var(--s-6) 0 var(--s-7); }
+.sec-title { font: 700 var(--t-d1)/.92 var(--f-display); text-transform: uppercase; }
+.section-head p { color: var(--text-2); max-width: 52ch; }
+
+/* A // Poster hero */
+.hero { position: relative; background: radial-gradient(var(--dots) 1px, transparent 1.5px) 0 0 / 16px 16px; }
+.reg { position: absolute; width: 24px; height: 24px; color: var(--text-off);
+  background: linear-gradient(currentColor 0 0) 50% 0 / 1px 100% no-repeat, linear-gradient(currentColor 0 0) 0 50% / 100% 1px no-repeat; }
+.reg-tl { top: 12px; left: 12px; } .reg-tr { top: 12px; right: 12px; } .reg-bl { bottom: 12px; left: 12px; } .reg-br { bottom: 12px; right: 12px; }
+.hero .wrap { padding-block: var(--s-8) var(--s-9); }
+.hero-id { display: flex; align-items: center; gap: var(--s-3) var(--s-4); flex-wrap: wrap; margin-top: var(--s-7); color: var(--text-2); }
+.tag-acid { background: var(--acid); color: var(--void); padding: 5px 8px; }
+.mega { font-family: var(--f-wide); font-weight: 900; font-stretch: 125%; font-size: var(--t-mega); line-height: .86; letter-spacing: -.02em; text-transform: uppercase; margin: var(--s-5) 0 var(--s-7); }
+.mega span { display: block; }
+.mega .hl { color: var(--accent-text); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--s-7) var(--s-8); align-items: start; }
+.hero-copy .lede { max-width: 36ch; }
+.seeking { display: flex; gap: var(--s-3); align-items: baseline; margin: var(--s-5) 0 var(--s-6); max-width: 48ch; color: var(--text-2); }
+.contact-line { margin-top: var(--s-5); color: var(--text-2); font-size: .95rem; }
+
+/* HUD panel: one cut corner, bracket ticks on the other two */
+.hud { position: relative; padding: var(--s-5); background: var(--surface-1); border: 1px solid var(--border);
+  clip-path: polygon(0 0, calc(100% - var(--cut-lg)) 0, 100% var(--cut-lg), 100% 100%, 0 100%); }
+.hud::before { content: ""; position: absolute; inset: 0; pointer-events: none; --g: linear-gradient(var(--accent) 0 0);
+  background: var(--g) 0 0 / 12px 2px, var(--g) 0 0 / 2px 12px, var(--g) 100% 100% / 12px 2px, var(--g) 100% 100% / 2px 12px; background-repeat: no-repeat; }
+.hud::after { content: ""; position: absolute; top: -1px; right: -1px; width: var(--cut-lg); height: var(--cut-lg); pointer-events: none;
+  background: linear-gradient(to top right, transparent calc(50% - .7px), var(--border) calc(50% - .7px) calc(50% + .7px), transparent calc(50% + .7px)); }
+.hud-head { display: flex; justify-content: space-between; gap: var(--s-3); padding-bottom: var(--s-3); margin: 0 var(--s-5) var(--s-4) 64px; border-bottom: 1px solid var(--border); color: var(--text-2); }
+
+/* Layer patterns. Any element with .litho and a p-* class gets a tint and a pattern. */
+.litho { position: relative; background: var(--tint, var(--surface-1)); --fill: var(--l-fill); }
+.litho::before { content: ""; position: absolute; inset: 0; opacity: var(--po, .32); pointer-events: none; }
+.p-shale { --tint: var(--l-shale); } .p-sand { --tint: var(--l-sand); } .p-lime { --tint: var(--l-lime); }
+.p-silt { --tint: var(--l-silt); } .p-bedrock { --tint: var(--l-bed); }
+.p-shale::before { background: repeating-linear-gradient(0deg, var(--fill) 0 1px, transparent 1px 6px); }
+.p-sand::before { background: radial-gradient(var(--fill) 1px, transparent 1.4px) 0 0 / 7px 7px; }
+.p-lime::before { background: linear-gradient(var(--fill) 1px, transparent 1px) 0 0 / 100% 12px, linear-gradient(90deg, var(--fill) 1px, transparent 1px) 0 0 / 24px 24px; }
+.p-silt::before { background: repeating-linear-gradient(0deg, var(--fill) 0 1px, transparent 1px 5px), radial-gradient(var(--fill) .8px, transparent 1.2px) 3px 2px / 10px 10px; }
+.p-bedrock::before { background: repeating-linear-gradient(45deg, var(--fill) 0 1px, transparent 1px 8px); }
+.litho.is-current { --tint: var(--surface-2); --fill: var(--acid); --po: .5; box-shadow: inset 3px 0 0 var(--acid); }
+.litho.is-upcoming { --tint: transparent; --po: .1; }
+
+/* Strata column */
+.strata { display: grid; }
+.stratum { display: grid; grid-template-columns: 64px minmax(0, 1fr); }
+.age { position: relative; color: var(--text-2); font-family: var(--f-mono); font-size: var(--t-micro); letter-spacing: .08em; }
+.age > span { position: absolute; right: 10px; white-space: nowrap; line-height: 1; }
+.age .age-base { bottom: -5px; }
+.age .age-top { top: -5px; }
+.age::after { content: ""; position: absolute; right: 0; bottom: 0; width: 6px; border-top: 1px solid var(--border-strong); }
+.stratum:first-child .age::before { content: ""; position: absolute; right: 0; top: 0; width: 6px; border-top: 1px solid var(--border-strong); }
+.age .now { color: var(--accent-text); font-weight: 500; transform: translateY(50%); }
+.layer { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-3); width: 100%; min-height: 56px; padding: 10px 14px;
+  border: 1px solid var(--border); border-bottom: 0; color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: background-color var(--d-instant) linear; }
+.stratum:last-child .layer { border-bottom: 1px solid var(--border); }
+.layer > * { position: relative; }
+.layer:hover { --tint: var(--surface-2); }
+.layer[aria-pressed="true"] { outline: 2px solid var(--support); outline-offset: -2px; }
+.layer .l-name { font: 600 1rem/1.15 var(--f-display); letter-spacing: .06em; text-transform: uppercase; }
+.layer .l-sub { display: block; color: var(--text-2); font: 500 var(--t-label)/1.3 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; }
+.layer .l-count { color: var(--text-2); font: 500 var(--t-label)/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.layer.is-current .l-count { color: var(--accent-text); }
+.layer.is-upcoming { color: var(--text-2); border-style: dashed; border-color: var(--border-strong); min-height: 40px; padding-block: 6px; }
+.layer.is-upcoming .l-name { font-size: .875rem; }
+.layer.is-upcoming .l-sub { display: inline; margin-left: 8px; }
+/* Unconformity: the one organic line against hard geometry */
+.layer.unconf { border-top-color: transparent; }
+.layer.unconf::after { content: ""; position: absolute; left: -1px; right: -1px; top: -5px; height: 9px; background: var(--border-strong);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 9'%3E%3Cpath d='M0 4.5 Q6 0.8 12 4.5 T24 4.5' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 9px;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 9'%3E%3Cpath d='M0 4.5 Q6 0.8 12 4.5 T24 4.5' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 9px; }
+:root[data-fx="on"] .strata.deposit .stratum { animation: settle var(--d-slow) var(--e-snap) both; animation-delay: calc(var(--k) * 50ms); }
+@keyframes settle { from { transform: translateY(-12px); opacity: 0; } }
+.column-key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: var(--s-4) 0 0; padding: 0 0 0 64px; list-style: none; color: var(--text-2); font: 500 var(--t-label)/1.3 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; }
+.column-key li { display: inline-flex; align-items: center; gap: 7px; }
+.column-key .k-now { color: var(--accent-text); }
+.column-key svg { width: 26px; height: 10px; flex: none; }
+.column-note { color: var(--text-2); font-size: .9rem; margin: var(--s-3) 0 0; padding-left: 64px; }
+
+/* D-01 hazard stripe at the hero seam */
+.stripe { height: 16px; background: repeating-linear-gradient(-45deg, var(--accent) 0 8px, var(--bg) 8px 16px); border-block: 1px solid var(--border); }
+
+/* C // Data wall: cards */
+.sub-label { color: var(--text-2); margin-bottom: var(--s-4); }
+.featured { margin-bottom: var(--s-7); }
+.featured-cards { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-5); align-items: stretch; }
+.card { position: relative; display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5); background: var(--surface-1); border: 1px solid var(--border); border-top: 4px solid var(--bar, var(--border)); color: var(--text); --bc: var(--border); transition: background-color var(--d-fast) var(--e-snap); }
+.card::after { content: ""; position: absolute; inset: -4px -1px -1px; pointer-events: none;
+  --d: linear-gradient(to top right, transparent calc(50% - .7px), var(--bc) calc(50% - .7px) calc(50% + .7px), transparent calc(50% + .7px));
+  background: var(--d) 0 100% / var(--cut-md) var(--cut-md) no-repeat, var(--d) 100% 0 / var(--cut-md) var(--cut-md) no-repeat; }
+/* R5 bracket lock: ticks snap to the two uncut corners */
+.card::before { content: ""; position: absolute; inset: 8px; opacity: 0; pointer-events: none; transition: inset var(--d-fast) var(--e-snap), opacity var(--d-fast) var(--e-snap); --g: linear-gradient(var(--accent) 0 0);
+  background: var(--g) 0 0 / 12px 2px, var(--g) 0 0 / 2px 12px, var(--g) 100% 100% / 12px 2px, var(--g) 100% 100% / 2px 12px; background-repeat: no-repeat; z-index: 1; }
+.card:hover, .card:focus-within { background: var(--surface-2); --bc: var(--border-strong); border-color: var(--border-strong); border-top-color: var(--bar, var(--border-strong)); }
+.card:hover::before, .card:focus-within::before { inset: 0; opacity: 1; }
+.card-meta { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); }
+.card h3, .card h4 { font: 600 var(--t-h3)/1.15 var(--f-display); letter-spacing: .02em; }
+.card-open { all: unset; cursor: pointer; }
+.card-open::after { content: ""; position: absolute; inset: 0; z-index: 2; }
+.card-open:focus-visible { outline: none; }
+.card:has(.card-open:focus-visible) { box-shadow: inset 0 0 0 2px var(--focus); }
+.card p { color: var(--text-2); font-size: .95rem; }
+.card .more { margin-top: auto; align-self: start; color: var(--accent-text); font: 600 .8125rem/1 var(--f-display); letter-spacing: .12em; text-transform: uppercase; padding-bottom: 4px; border-bottom: 2px solid currentColor; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { padding: 4px 6px; border: 1px solid var(--border); color: var(--text-2); font: 500 var(--t-label)/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; }
+.feature { padding: 0; }
+.feature .f-body { display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5); flex: 1; }
+.feature h3 { font: 700 var(--t-h2)/1.05 var(--f-display); letter-spacing: .01em; }
+.f-media { border-bottom: 1px solid var(--border); background: var(--bg); }
+.f-media img { width: 100%; aspect-ratio: 1400 / 994; object-fit: cover; object-position: 30% 50%; }
+/* HUD stat panel: stays dark in both themes */
+.f-stat { position: relative; display: flex; flex-direction: column; justify-content: end; gap: var(--s-2); padding: var(--s-6) var(--s-5) var(--s-5); min-height: 220px; flex: 1 1 auto; background: #0B0C0E; color: #E8E6DF; }
+.feature:has(.f-stat) .f-body { flex: 0 0 auto; }
+.f-stat > * { position: relative; }
+.f-num { font: 700 clamp(3.5rem, 2.4rem + 4vw, 6rem)/.9 var(--f-display); color: #C8FF00; font-variant-numeric: tabular-nums; }
+.f-lab { font: 500 var(--t-label)/1.4 var(--f-mono); letter-spacing: .04em; color: #A3A9AF; max-width: 34ch; }
+.f-stat .micro { color: #6B7178; }
+.scan::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgb(255 255 255 / .05) 0 1px, transparent 1px 3px); }
+:root[data-fx="off"] .scan::after { display: none; }
+.f-result { padding: var(--s-3) 0 var(--s-3) var(--s-4); box-shadow: inset 3px 0 0 var(--accent); }
+.f-result .label { display: block; color: var(--accent-text); margin-bottom: 4px; }
+.card .f-result p { color: var(--text); }
+
+/* Filters as index tabs */
+.filters { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-6); margin-bottom: var(--s-7); align-items: center; }
+.filter-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.filter-row > .label { color: var(--text-2); margin-right: var(--s-2); }
+.chip { min-height: 32px; padding: 0 12px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-2); cursor: pointer; font: 500 var(--t-label)/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; transition: background var(--d-instant) linear, color var(--d-instant) linear; }
+.chip:hover { background: var(--surface-2); color: var(--text); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.chip.pill { background: var(--support); border-color: var(--support); color: var(--on-support); }
+
+/* Semester groups */
+.sem-group { display: grid; grid-template-columns: 12px 220px minmax(0, 1fr); gap: 0 var(--s-5); padding: var(--s-6) 0; border-top: 1px solid var(--border); }
+.sem-group:first-child { border-top: 0; padding-top: 0; }
+.band { border: 1px solid var(--border); }
+.sem-meta h3 { font: 800 clamp(1.25rem, 1.05rem + .8vw, 1.6rem)/1.05 var(--f-wide); font-stretch: 125%; text-transform: uppercase; margin-bottom: var(--s-2); }
+.sem-meta > .label { color: var(--text-2); display: block; }
+.sem-meta .courses { margin: var(--s-4) 0 0; padding: 0; list-style: none; display: grid; gap: var(--s-3); }
+.sem-meta .courses li { display: grid; justify-items: start; gap: 4px; }
+.course { padding: 3px 6px; border: 1px solid var(--border-strong); font: 500 var(--t-label)/1.2 var(--f-mono); letter-spacing: .08em; }
+.course-name { font-size: .875rem; line-height: 1.35; color: var(--text-2); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s-5); }
+.empty { padding: var(--s-5); border: 1px dashed var(--border-strong); color: var(--text-2); display: grid; gap: 6px; }
+.empty .label { color: var(--text); }
+
+/* B // Spec sheet: experience */
+.timeline { display: grid; border-top: 1px solid var(--border); }
+.role { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: var(--s-6); padding: var(--s-5) 0; border-bottom: 1px solid var(--border); }
+.role .when { color: var(--text-2); font-variant-numeric: tabular-nums; padding-top: 5px; }
+.role h3 { font: 600 var(--t-h3)/1.2 var(--f-display); letter-spacing: .02em; }
+.role .org { color: var(--text); font-weight: 500; font-size: .95rem; margin: 4px 0 var(--s-2); }
+.role p { max-width: 68ch; color: var(--text-2); }
+
+/* D // Split dossier: about */
+.about-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s-7) var(--s-8); margin-top: var(--s-6); }
+.dossier-media { display: grid; align-content: start; gap: var(--s-5); }
+.outline-num { font: 700 clamp(7rem, 5rem + 10vw, 15rem)/.8 var(--f-display); color: transparent; -webkit-text-stroke: 1.5px var(--accent-text); letter-spacing: -.02em; }
+.headshot { width: min(100%, 320px); aspect-ratio: 1; object-fit: cover; border: 1px solid var(--border-strong); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-lg)), calc(100% - var(--cut-lg)) 100%, 0 100%); }
+.dossier-body .sec-title { margin-bottom: var(--s-5); }
+.dossier-body > p { max-width: 64ch; margin-bottom: var(--s-4); }
+.spec { margin-top: var(--s-6); border-top: 1px solid var(--border); }
+.spec-row { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--s-2) var(--s-5); padding: var(--s-3) 0; border-bottom: 1px solid var(--border); }
+.spec-row > .label { color: var(--text-2); padding-top: 3px; margin: 0; }
+.spec-row ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 2px 0; }
+.spec-row li:not(:last-child)::after { content: "/"; margin: 0 10px; color: var(--text-off); }
+.spec-row dd { margin: 0; overflow-wrap: anywhere; }
+.noscript-list { padding-left: 1.2em; max-width: 72ch; color: var(--text-2); }
+.noscript-list li { margin-bottom: 10px; }
+
+/* A // Poster CTA: contact */
+.contact { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--s-7) var(--s-8); align-items: end; margin-top: var(--s-6); }
+.contact h2 { font-family: var(--f-wide); font-weight: 900; font-stretch: 125%; font-size: var(--t-h1); line-height: .95; letter-spacing: -.01em; text-transform: uppercase; }
+.contact .lede { margin: var(--s-4) 0 var(--s-6); max-width: 34ch; color: var(--text-2); }
+.contact .spec { margin-top: 0; }
+.contact .spec-row { grid-template-columns: 110px minmax(0, 1fr); }
+
+/* Footer */
+.site-foot { border-top: 2px solid var(--accent); padding-block: var(--s-7) var(--s-6); color: var(--text-2); }
+.foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: var(--s-6); }
+.foot-grid h2 { color: var(--text-off); margin-bottom: var(--s-3); font-weight: 500; }
+.foot-grid ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.foot-grid a:not(.brand) { color: var(--text); text-decoration: none; }
+.foot-grid a:not(.brand):hover { text-decoration: underline; }
+.foot-note { margin-top: var(--s-3); font-size: .9rem; }
+.foot-code { display: grid; gap: 6px; justify-items: start; }
+.foot-base { display: flex; justify-content: space-between; gap: var(--s-4); flex-wrap: wrap; margin-top: var(--s-7); padding-top: var(--s-4); border-top: 1px solid var(--border); font: 500 var(--t-label)/1.3 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; }
+
+/* Project dialog (E2 overlay) */
+dialog { width: min(880px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 1px solid var(--border-strong); border-top: 4px solid var(--bar, var(--accent)); background: var(--surface-1); color: var(--text);
+  clip-path: polygon(0 0, calc(100% - var(--cut-lg)) 0, 100% var(--cut-lg), 100% 100%, 0 100%); }
+dialog::backdrop { background: var(--scrim); }
+.dlg { padding: clamp(24px, 4vw, 40px); display: grid; gap: var(--s-4); }
+.dlg-top { display: flex; justify-content: space-between; gap: var(--s-4); align-items: start; }
+.dlg-eyebrow { color: var(--accent-text); margin-bottom: var(--s-3); }
+.dlg h3 { font: 700 clamp(1.75rem, 1.3rem + 2vw, 2.75rem)/1.02 var(--f-display); letter-spacing: .01em; }
+.dlg-role { color: var(--text-2); margin-top: var(--s-2); }
+.dlg .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.dlg-summary { font-size: var(--t-lede); line-height: 1.45; max-width: 64ch; }
+.dlg ul { margin: 0; padding-left: 1.2em; display: grid; gap: var(--s-2); max-width: 70ch; }
+.dlg li::marker { content: "\25A0  "; color: var(--accent-text); font-size: .7em; }
+.dlg h4 { display: flex; align-items: center; gap: var(--s-3); margin-top: var(--s-3); color: var(--text-2); }
+.dlg h4::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+.result { padding: var(--s-4) var(--s-5); background: var(--surface-2); box-shadow: inset 3px 0 0 var(--accent); }
+.result .label { display: block; color: var(--accent-text); margin-bottom: 6px; }
+.result p { max-width: 66ch; }
+.figs { display: grid; gap: var(--s-5); }
+figure { margin: 0; }
+figure img { width: auto; max-width: 100%; max-height: 560px; margin-inline: auto; border: 1px solid var(--border); background: var(--bg); }
+figcaption { color: var(--text-2); font-size: .875rem; margin-top: var(--s-2); }
+.dlg-foot { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); flex-wrap: wrap; padding-top: var(--s-4); border-top: 1px solid var(--border); }
+.dlg-nav { display: flex; gap: var(--s-2); flex-wrap: wrap; }
+.copy-field { font: 400 .875rem var(--f-mono); padding: 9px 10px; border: 1px solid var(--border-strong); background: var(--bg); color: var(--text); min-width: 0; width: min(100%, 340px); }
+.close { width: 40px; height: 40px; flex: none; border: 1px solid var(--border-strong); background: transparent; color: var(--text); cursor: pointer; font: 400 1.4rem/1 var(--f-mono); }
+.close:hover { background: var(--surface-2); }
+
+/* R4 slice glitch on the hero CTA only */
+.glitch { position: relative; display: inline-block; }
+.glitch::before, .glitch::after { content: attr(data-text); content: attr(data-text) / ""; position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.glitch::before { color: #FF2D87; clip-path: inset(0 0 60% 0); }
+.glitch::after { color: var(--cryo); clip-path: inset(55% 0 0 0); }
+:root[data-fx="on"] .btn:hover .glitch::before { opacity: 1; animation: g1 120ms steps(2) 1 forwards; }
+:root[data-fx="on"] .btn:hover .glitch::after { opacity: 1; animation: g2 120ms steps(2) 1 forwards; }
+@keyframes g1 { to { transform: translateX(-3px); opacity: 0; } }
+@keyframes g2 { to { transform: translateX(3px); opacity: 0; } }
+
+/* Breakpoints */
+@media (max-width: 1100px) {
+  .hero-grid, .about-grid, .contact { grid-template-columns: 1fr; }
+  .outline-num { font-size: clamp(5rem, 4rem + 8vw, 8rem); }
+}
+@media (max-width: 900px) {
+  .featured-cards { grid-template-columns: 1fr; }
+  .role { grid-template-columns: 1fr; gap: var(--s-2); }
+  .sem-group { grid-template-columns: 10px minmax(0, 1fr); gap: var(--s-4); }
+  .sem-group .band { grid-row: span 2; }
+  .foot-grid { grid-template-columns: 1fr 1fr; }
+  .site-head nav { order: 3; width: 100%; margin-left: 0; gap: 4px 18px; }
+  .site-head nav a { min-height: 40px; }
+  .controls { margin-left: auto; }
+  .site-head .wrap { padding-top: 8px; }
+}
+@media (max-width: 600px) {
+  .spec-row, .contact .spec-row { grid-template-columns: 1fr; gap: 2px; }
+  .site-head nav a .n { display: none; }
+  .stratum { grid-template-columns: 52px minmax(0, 1fr); }
+  .hud { padding: var(--s-4); }
+  .hud-head { margin-left: 52px; margin-right: var(--s-4); }
+  .column-key, .column-note { padding-left: 52px; }
+  .age > span { right: 7px; }
+  .layer.is-upcoming .l-sub { display: none; }
+  .reg { display: none; }
+  .ctl { padding: 0 8px; }
+}
+
+/* Motion safety (R7) and user controls */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .sec-head::after { transform: none !important; }
+  .scan::after { display: none; }
+}
+:root[data-fx="off"] *, :root[data-fx="off"] *::before, :root[data-fx="off"] *::after { animation: none !important; }
+@media (forced-colors: active) {
+  .cut, .cut-sm, .hud, dialog, .headshot { clip-path: none; }
+  .card::after, .hud::after { display: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+
+<div class="sys-strip micro" aria-hidden="true"><div class="wrap"><span><b>DOC.ID</b> ZM-PF-001 // Environmental science // Duke NSOE</span><span id="sys-right"></span></div></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="emblem" aria-hidden="true"></span>Zack Miller</a>
+    <nav aria-label="Sections">
+      <a href="#work"><span class="n" aria-hidden="true">01</span>Work</a>
+      <a href="#experience"><span class="n" aria-hidden="true">02</span>Experience</a>
+      <a href="#about"><span class="n" aria-hidden="true">03</span>About</a>
+      <a href="#contact"><span class="n" aria-hidden="true">04</span>Contact</a>
+    </nav>
+    <div class="controls">
+      <button type="button" class="ctl" id="theme-btn">Theme: <span>Dark</span></button>
+      <button type="button" class="ctl" id="fx-btn" aria-pressed="true">Effects: <span>On</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-name">
+    <span class="reg reg-tl" aria-hidden="true"></span><span class="reg reg-tr" aria-hidden="true"></span><span class="reg reg-bl" aria-hidden="true"></span><span class="reg reg-br" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="sec-head label" aria-hidden="true"><span class="idx">00</span><span>Sec.00 // Operator ID</span></div>
+      <div class="hero-id label"><span class="tag-acid">Environmental scientist</span><span>Duke MEM // Class of 2028</span></div>
+      <h1 id="hero-name" class="mega" aria-label="Zack Miller"><span>Zack</span> <span class="hl">Miller</span></h1>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="lede">I study the path materials take from the ground to the factory, and what that path costs the land, the air and the people along it.</p>
+          <p class="seeking"><span class="status s-open">Open</span><span id="seeking-text"></span></p>
+          <div class="links">
+            <a class="btn primary cut-sm" href="#work"><span class="glitch" data-text="See my work">See my work</span><span class="chev" aria-hidden="true">&gt;&gt;</span></a>
+            <a class="btn" href="files/Zack-Miller-Resume.pdf"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5v8M3.5 6 7 9.5 10.5 6M2 12.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>R&eacute;sum&eacute; (PDF)</a>
+            <a class="btn" href="https://www.linkedin.com/in/zmiller31" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/Z-Miller-0" rel="noopener">GitHub</a>
+          </div>
+          <p class="contact-line"><a href="mailto:zachary.miller@duke.edu">zachary.miller@duke.edu</a> // <span id="home-base"></span></p>
+        </div>
+
+        <div class="hud column-wrap">
+          <div class="hud-head label"><span>Work by semester</span><span>Youngest on top</span></div>
+          <div class="strata" id="strata" role="group" aria-label="Filter work by semester"></div>
+          <ul class="column-key" aria-label="Column key">
+            <li><span class="k-now" aria-hidden="true">&#9661;</span>Today</li>
+            <li><svg viewBox="0 0 26 10" aria-hidden="true"><path d="M1 5 Q7 1.5 13 5 T25 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Unconformity: industry to grad school</li>
+            <li><svg viewBox="0 0 26 10" aria-hidden="true"><path d="M1 5H25" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 3"/></svg>Not yet deposited</li>
+          </ul>
+          <p class="column-note">Each layer is a semester and pre-Duke work is the bedrock. Select a layer to see what came out of it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="sec-head label" aria-hidden="true"><span class="idx">01</span><span>Sec.01 // Work log</span></div>
+      <div class="section-head">
+        <h2 id="work-title" class="sec-title">Work</h2>
+        <p>Research, maps, tools and coursework, grouped by the semester they came from.</p>
+      </div>
+      <div class="featured" id="featured">
+        <p class="sub-label label">Selected work</p>
+        <div class="featured-cards" id="featured-cards"></div>
+      </div>
+      <div class="filters">
+        <div class="filter-row" id="theme-filter"><span class="label">Filter // Theme</span></div>
+        <div class="filter-row" id="sem-state" hidden></div>
+      </div>
+      <div id="groups"></div>
+      <noscript>
+        <ul class="noscript-list">
+          <li><strong>Mapping the rare earth magnet supply chain.</strong> The CM Magnet Stack: a nine-layer map of the NdFeB magnet supply chain, from rare earth deposits to the trade flows and export rules that govern them. Built in ArcGIS Pro and published as an interactive stack.</li>
+          <li><strong>arcpro-mcp: Claude in ArcGIS Pro.</strong> An open-source server that lets an AI assistant work inside a live ArcGIS Pro project: read layers, run geoprocessing, style maps and export layouts.</li>
+          <li><strong>Global mining deregulation literature review.</strong> A review of how countries are loosening and rewriting mining rules in the race for critical minerals.</li>
+          <li><strong>Critical Minerals Policy Globe.</strong> An interactive globe where you click a country to read its mining and critical mineral policy, drawn from a curated database of peer-reviewed papers.</li>
+          <li><strong>Valuation and M&amp;A case: Ross Inc..</strong> A strategic alternatives review for Ross&#x27;s board: valued its retail and tech units with three-scenario DCF models and trading comparables, then advised on a $90M buyout bid for RetailCo, an acquisition of StoreCo and other ways to raise shareholder value.</li>
+          <li><strong>Hershey: peer benchmarking and a packaging partnership.</strong> Benchmarked Hershey against confectionery peers on financial and ESG metrics, then proposed to its board a five-year, $29M partnership with the Ellen MacArthur Foundation to make its packaging recyclable, lighter and ready for extended producer responsibility (EPR) fees.</li>
+          <li><strong>Industrial source testing and CEMS audits.</strong> EPA source testing and continuous emissions monitoring audits at pulp and paper mills, coke plants, a phosphate mine and an offshore wind substation across the Eastern and Central U.S.</li>
+          <li><strong>Seasonal liver pigment in a lungless salamander.</strong> Tested whether liver melanin in the southern gray-cheeked salamander, Plethodon metcalfi, tracks the seasons or metabolic rate, using animals collected in fall, winter and spring in Pisgah National Forest, NC.</li>
+          <li><strong>Seals, salmon and a trophic cascade in Lake Saimaa.</strong> An Ecopath with Ecosim food web model of Lake Saimaa, Finland, built to test whether conservation-driven growth of the endangered Saimaa ringed seal would set off a trophic cascade.</li>
+          <li><strong>Life cycle assessment of a PFAS removal resin.</strong> A cradle-to-grave life cycle assessment of Sorbenta&#x27;s new ion exchange (IEX) resin for removing PFAS from water, compared with granular activated carbon (GAC). Senior capstone with a five-person team.</li>
+          <li><strong>Giant salamander habitat under climate change.</strong> A GIS habitat model for the Japanese giant salamander, Andrias japonicus, and a projection of how much of that habitat stays within the species&#x27; 25 °C thermal limit after 2100.</li>
+          <li><strong>UV, canopy cover and a New Zealand shrub.</strong> A week of fieldwork in Te Ākau Tai Toka (the Catlins) testing whether Coprosma rotundifolia, a native New Zealand shrub, turns its leaves purple with anthocyanins to shield itself from UV where the canopy opens up.</li>
+          <li><strong>Heat waves, cold snaps and mealworm beetles.</strong> A lab experiment on 120 mealworm beetles, Tenebrio molitor, testing whether a heat wave followed by a cold snap hurts recovery more than either stress alone.</li>
+          <li><strong>GIS coursework site, UNC GEOG 370.</strong> Ten GIS assignments and three exams, published as a small website for UNC&#x27;s GEOG 370.</li>
+        </ul>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="exp-title">
+    <div class="wrap">
+      <div class="sec-head label" aria-hidden="true"><span class="idx">02</span><span>Sec.02 // Service record</span></div>
+      <div class="section-head">
+        <h2 id="exp-title" class="sec-title">Experience</h2>
+        <p>Field, lab, industry and leadership roles.</p>
+      </div>
+      <div class="timeline" id="timeline"></div>
+      <noscript>
+        <ul class="noscript-list">
+          <li><strong>Research Assistant, Critical Minerals</strong>, Transdisciplinary Environments Lab, Duke University (Oct 2026 to now)</li>
+          <li><strong>Master of Environmental Management</strong>, Nicholas School of the Environment, Duke University (Aug 2026 to May 2028)</li>
+          <li><strong>Air Quality Scientist</strong>, AECOM, multi-state field assignments (Jun 2025 to Jun 2026)</li>
+          <li><strong>Lab Assistant, Peifer Lab</strong>, Department of Biology, UNC Chapel Hill (Jul 2024 to Jun 2025)</li>
+          <li><strong>Study abroad research semester</strong>, University of Otago, Dunedin, New Zealand (Feb to Jun 2024)</li>
+          <li><strong>B.S. Environmental Science and B.A. Biology</strong>, University of North Carolina at Chapel Hill (2021 to May 2025)</li>
+          <li><strong>Co-founder and VP of Social and Development</strong>, Epsilon Eta Environmental Honors Fraternity, UNC (Jun 2022 to May 2025)</li>
+        </ul>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head label" aria-hidden="true"><span class="idx">03</span><span>Sec.03 // Dossier</span></div>
+      <div class="about-grid">
+        <div class="dossier-media">
+          <span class="outline-num" aria-hidden="true">03</span>
+          <!-- Upload files/headshot.jpg (square, about 400 px) and it appears here. Stays hidden until then. -->
+          <img class="headshot" src="files/headshot.jpg" alt="Portrait of Zack Miller" width="320" height="320" hidden onload="this.hidden=false">
+        </div>
+        <div class="dossier-body">
+          <h2 id="about-title" class="sec-title">About</h2>
+          <p>I started in the field. At UNC Chapel Hill I earned a B.S. in Environmental Science and a B.A. in Biology, and spent a semester at the University of Otago in New Zealand studying how plants and insects handle UV and heat stress.</p>
+          <p>After graduating I spent a year as an Air Quality Scientist at AECOM, running EPA source tests and CEMS audits across the Eastern and Central U.S.: pulp and paper mills, coke plants, a phosphate mine and an offshore wind substation in the New York Bight. That work showed me how much of an environmental outcome is decided inside industrial supply chains.</p>
+          <p>Now I am a Master of Environmental Management student at Duke's Nicholas School, concentrating in Terrestrial and Freshwater Ecosystems and in Business and the Environment. With the Transdisciplinary Environments Lab I research critical mineral supply chains, starting with the rare earth magnets inside motors, turbines and electronics.</p>
+          <div class="spec" id="skills"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head label" aria-hidden="true"><span class="idx">04</span><span>Sec.04 // Uplink</span></div>
+      <div class="contact">
+        <div>
+          <h2 id="contact-title">Open a channel</h2>
+          <p class="lede">Let&rsquo;s talk about supply chains, sustainability or a map you need built.</p>
+          <a class="btn primary cut-sm" href="mailto:zachary.miller@duke.edu">Email me <span class="chev" aria-hidden="true">&gt;&gt;</span></a>
+        </div>
+        <dl class="spec">
+          <div class="spec-row"><dt class="label">Email</dt><dd><a href="mailto:zachary.miller@duke.edu">zachary.miller@duke.edu</a> (Duke)<span id="email-personal"></span></dd></div>
+          <div class="spec-row"><dt class="label">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/zmiller31" rel="noopener">linkedin.com/in/zmiller31</a></dd></div>
+          <div class="spec-row"><dt class="label">GitHub</dt><dd><a href="https://github.com/Z-Miller-0" rel="noopener">github.com/Z-Miller-0</a></dd></div>
+          <div class="spec-row"><dt class="label">R&eacute;sum&eacute;</dt><dd><a href="files/Zack-Miller-Resume.pdf">One page (PDF)</a> // <a href="files/Zack-Miller-CV.pdf">Full CV (PDF)</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><span class="emblem" aria-hidden="true"></span>Zack Miller</a>
+        <p class="foot-note">Environmental scientist and Duke MEM student mapping critical mineral supply chains.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="label">Index</h2>
+        <ul><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+      </nav>
+      <div>
+        <h2 class="label">Files</h2>
+        <ul><li><a href="files/Zack-Miller-Resume.pdf">R&eacute;sum&eacute; (PDF)</a></li><li><a href="files/Zack-Miller-CV.pdf">Full CV (PDF)</a></li><li><a href="https://github.com/Z-Miller-0" rel="noopener">GitHub</a></li></ul>
+      </div>
+      <div class="foot-code" aria-hidden="true"><span class="barcode"></span><span class="micro">ZM-PF-001 // NSOE</span><span class="micro">Doc end // EOF</span></div>
+    </div>
+    <div class="foot-base"><span>&copy; <span id="year"></span> Zack Miller</span><span id="updated"></span></div>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg" id="dlg-body"></div>
+</dialog>
+
+<script>
+/* =====================================================================
+   PORTFOLIO CONTENT. Edit this block to update the site.
+   To add a project: copy one block inside PROJECTS, change the fields,
+   and set "semester" to one of the ids in SEMESTERS. README.md lists
+   every field.
+   ===================================================================== */
+
+const LAST_UPDATED = "November 2026";
+const SEEKING = "Open to Summer 2027 internships in critical minerals, supply chains and sustainability.";
+const HOME_BASE = "Cary, NC";
+
+// Youngest first. Status (current, past, upcoming) is worked out from the dates.
+const SEMESTERS = [
+  { id: "sp28", name: "Spring 2028", sub: "MEM semester 4", start: "2028-01-05", end: "2028-05-15", pattern: "p-shale", courses: [] },
+  { id: "fa27", name: "Fall 2027",   sub: "MEM semester 3", start: "2027-08-15", end: "2028-01-04", pattern: "p-sand", courses: [] },
+  { id: "su27", name: "Summer 2027", sub: "Internship",     start: "2027-05-16", end: "2027-08-14", pattern: "p-silt", courses: [] },
+  { id: "sp27", name: "Spring 2027", sub: "MEM semester 2", start: "2027-01-05", end: "2027-05-15", pattern: "p-lime", courses: [] },
+  { id: "fa26", name: "Fall 2026",   sub: "MEM semester 1", start: "2026-08-15", end: "2027-01-04", pattern: "p-sand", courses: [
+    { code: "ENV 520", name: "Resource and Environmental Economics I" },
+    { code: "ENV 521", name: "Resource and Environmental Economics II" }
+  ] },
+  { id: "pre",  name: "Before Duke", sub: "UNC, Otago, AECOM", start: "2021-08-01", end: "2026-08-14", pattern: "p-bedrock", courses: [] }
+];
+
+const THEMES = ["Critical minerals", "GIS and tools", "Policy", "Business and finance", "Air quality", "Life cycle assessment", "Ecology"];
+
+// status: "progress" | "complete" | "planned"
+// Optional fields: featured (true puts it in Selected work), result (one-line key result),
+// images ([{ src, alt, caption }]), stat ({ value, label }, shown on a featured card with no image).
+const PROJECTS = [
+  {
+    id: "cm-magnet-stack",
+    semester: "fa26",
+    featured: true,
+    title: "Mapping the rare earth magnet supply chain",
+    status: "progress",
+    themes: ["Critical minerals", "GIS and tools"],
+    summary: "The CM Magnet Stack: a nine-layer map of the NdFeB magnet supply chain, from rare earth deposits to the trade flows and export rules that govern them. Built in ArcGIS Pro and published as an interactive stack.",
+    result: "China makes 94.4% of the world's NdFeB magnets and refines 91.3% of magnet rare earths (IEA, 2024). In 2025, 72.7% of US magnet imports came from China.",
+    role: "Research Assistant, Duke TDE Lab",
+    details: [
+      "Nine layers on an Eckert IV equal-area base: countries, reserves with 3,114 USGS deposit sites, 17 producing mines, 10 separation and refining sites, 15 magnet plants, 2025 trade flows, US imports by source, and export policy as of 10 Nov 2026.",
+      "Every mine, refinery and plant was checked as operating in 2025 and tagged with a location confidence, so each dot is a verified site, not a capacity estimate.",
+      "Trade flows cover permanent magnets (HS 850511), rare earth compounds (HS 2846) and rare earth metals (HS 280530) from UN Comtrade.",
+      "Sources include USGS, IEA, UN Comtrade, Natural Earth, company filings and MOFCOM announcements.",
+      "Shared with the TDE Lab as a briefing memo. Next is a Proposed CM Stack that draws a US mine-to-magnet chain on the same base."
+    ],
+    tools: ["ArcGIS Pro", "arcpy", "Eckert IV projection", "UN Comtrade", "USGS MCS 2026", "Supply chain mapping"],
+    images: [
+      { src: "files/cm-magnet-stack.jpg", alt: "Nine translucent map layers stacked in 3D, from the base map up to policy, each labeled with a headline figure.", caption: "Stacked view. Each sheet is one layer of the ArcGIS map." },
+      { src: "files/cm-magnet-stack-overlay.jpg", alt: "World map with all layers overlaid: China filled red, trade arcs from China to Europe, the US and Asia, and mine and plant dots.", caption: "Overlay view, with every layer flattened onto one map." }
+    ],
+    links: [{ label: "Open the interactive map", url: "files/cm-magnet-stack.html" }]
+  },
+  {
+    id: "arcpro-mcp",
+    semester: "fa26",
+    featured: true,
+    title: "arcpro-mcp: Claude in ArcGIS Pro",
+    status: "complete",
+    themes: ["GIS and tools"],
+    summary: "An open-source server that lets an AI assistant work inside a live ArcGIS Pro project: read layers, run geoprocessing, style maps and export layouts.",
+    result: "Built the CM Magnet Stack maps from plain-language requests to Claude, with every path to arbitrary code blocked unless the user opts in.",
+    stat: { value: "2,198", label: "ArcGIS Pro 3.7.3 tools security-reviewed for v0.4.0" },
+    role: "Builder and maintainer",
+    details: [
+      "Connects Claude to ArcGIS Pro through a small bridge script that runs inside Pro with arcpy, so Pro's Python environment stays untouched.",
+      "Covers layer inspection, attribute queries, selections, symbology, labels, layouts, exports and any geoprocessing tool.",
+      "Version 0.4.0 (November 2026) added a one-command installer and a security review of all 2,198 tools in ArcGIS Pro 3.7.3.",
+      "Used to build the CM Magnet Stack maps."
+    ],
+    tools: ["Python", "arcpy", "Model Context Protocol", "ArcGIS Pro 3.7"],
+    links: [{ label: "Code on GitHub", url: "https://github.com/Z-Miller-0/arcpro-mcp" }]
+  },
+  {
+    id: "mining-dereg-review",
+    semester: "fa26",
+    title: "Global mining deregulation literature review",
+    status: "progress",
+    themes: ["Critical minerals", "Policy"],
+    summary: "A review of how countries are loosening and rewriting mining rules in the race for critical minerals.",
+    role: "Research Assistant, Duke TDE Lab",
+    details: [
+      "Synthesizes 2025 to 2026 work on resource nationalism, licensing and fiscal reform, Free, Prior and Informed Consent (FPIC), and supply chain due diligence.",
+      "Supports the lab's critical minerals research and grant writing.",
+      "Builds the source base for the planned Critical Minerals Policy Globe."
+    ],
+    tools: ["Literature review", "Policy analysis", "Zotero"],
+    links: []
+  },
+  {
+    id: "policy-globe",
+    semester: "fa26",
+    title: "Critical Minerals Policy Globe",
+    status: "planned",
+    themes: ["Critical minerals", "Policy", "GIS and tools"],
+    summary: "An interactive globe where you click a country to read its mining and critical mineral policy, drawn from a curated database of peer-reviewed papers.",
+    role: "Designer and developer",
+    details: [
+      "Each country links to the papers behind its summary, so every claim is traceable.",
+      "Runs on the paper collection from the mining deregulation review."
+    ],
+    tools: ["Web mapping", "Research database"],
+    links: []
+  },
+  {
+    id: "ross-valuation",
+    semester: "fa26",
+    title: "Valuation and M&A case: Ross Inc.",
+    status: "complete",
+    themes: ["Business and finance"],
+    summary: "A strategic alternatives review for Ross's board: valued its retail and tech units with three-scenario DCF models and trading comparables, then advised on a $90M buyout bid for RetailCo, an acquisition of StoreCo and other ways to raise shareholder value.",
+    result: "Advised against selling RetailCo for $90M: after about $23M of tax, Ross would keep $66M for a business worth $92M to it. Recommended countering at $150M and capping a StoreCo bid at $174M.",
+    role: "Duke MEM coursework, team of three",
+    details: [
+      "Built WACCs from October 2026 market inputs, averaging CAPM with a cost-of-debt-plus-premium check so equity never cost less than debt: 12.3% for TechCo and 11.7% for the retailers.",
+      "Valued merger cost savings of $6.9M a year at $29M, and set a StoreCo bid plan: open at $140M, aim for $155M, walk away above $174M.",
+      "Showed that a buyback would destroy value, since the stock traded about 24% above our $11.85 a share estimate.",
+      "Found that selling the whole company at a typical 26 to 35% takeover premium, at $19.56 to $20.91 a share, was the only option big enough to move the share price, and recommended an independent board committee to test buyer interest."
+    ],
+    tools: ["DCF modeling", "Trading comparables", "WACC", "Synergy valuation", "Accretion and dilution", "Excel"],
+    images: [
+      { src: "files/ross-valuation-ranges.jpg", alt: "Three football field charts of enterprise value ranges for RetailCo, StoreCo and TechCo, comparing trading comparables with DCF ranges, with dashed lines marking the Gold Capital offer, StoreCo bid prices and TechCo's market-implied value.", caption: "Valuation ranges for each business unit, with the offers and bid prices marked." }
+    ],
+    links: [{ label: "Board memo (PDF)", url: "files/Miller-2026-Ross-strategic-review.pdf" }]
+  },
+  {
+    id: "hershey-benchmark",
+    semester: "fa26",
+    title: "Hershey: peer benchmarking and a packaging partnership",
+    status: "complete",
+    themes: ["Business and finance", "Policy"],
+    summary: "Benchmarked Hershey against confectionery peers on financial and ESG metrics, then proposed to its board a five-year, $29M partnership with the Ellen MacArthur Foundation to make its packaging recyclable, lighter and ready for extended producer responsibility (EPR) fees.",
+    result: "Hershey leads its peers on climate but trails every one on packaging, with only 26% of its plastic designed for recycling. The proposed partnership pays back in 2032, with a ten-year NPV of $19.5M.",
+    role: "ENVIRON 811, Business and the Environment, Duke, team of five",
+    details: [
+      "Benchmarking: Hershey had the highest margin and free cash flow of its peers, but its margin fell 630 bp in FY2025, against a 110 bp drop for the peer median, because of its US and cocoa concentration. It also had no validated net-zero target, while four of its peers did.",
+      "Packaging scorecard: compared Hershey with Mondelēz, Nestlé, Mars, Ferrero and Lindt on recyclability, virgin plastic, recycled content and dated targets. Hershey lagged on all of them.",
+      "Business case: doing nothing exposes Hershey to $9M to $16M a year in EPR fees by 2030, and California will require 100% recyclable packaging by 2032. The partnership saves about $10M a year by 2030.",
+      "Plan: pilot three wrapper redesigns in 2027, scale to the top 25 products by 2029 and embed circular design by 2031, with budget released at two stage gates and six SMART KPIs."
+    ],
+    tools: ["Financial benchmarking", "ESG analysis", "Materiality analysis", "Stakeholder analysis", "Business case modeling", "NPV", "SMART KPIs"],
+    images: [
+      { src: "files/hershey-peer-benchmark.jpg", alt: "Table of 2025 packaging and climate KPIs for Hershey, Mondelēz, Nestlé, Mars, Ferrero and Lindt. Hershey's cells are red for every packaging metric and green for Scope 1 and 2 reduction and renewable electricity.", caption: "Hershey against five peers on packaging and climate KPIs." },
+      { src: "files/hershey-cost-benefit.jpg", alt: "Slide with the $29M budget split across five uses and a bar chart of annual cost and benefit from 2027 to 2032, with benefits overtaking costs in 2030.", caption: "Where the $29M goes, and annual cost against benefit." }
+    ],
+    links: [{ label: "Board presentation (PDF)", url: "files/Miller-2026-Hershey-packaging-proposal.pdf" }]
+  },
+  {
+    id: "aecom-source-testing",
+    semester: "pre",
+    title: "Industrial source testing and CEMS audits",
+    status: "complete",
+    themes: ["Air quality"],
+    summary: "EPA source testing and continuous emissions monitoring audits at pulp and paper mills, coke plants, a phosphate mine and an offshore wind substation across the Eastern and Central U.S.",
+    role: "Air Quality Scientist, AECOM, Jun 2025 to Jun 2026",
+    details: [
+      "Ran isokinetic stack sampling under EPA Method 5 (filterable particulate) and Method 202 (condensable particulate), and supported Relative Accuracy Test Audits (RATAs) that certify CEMS performance.",
+      "Equinor Empire Wind offshore substation, NY (Jun 2026): EPA Method 9 opacity observations in the New York Bight, working out compliant observer positions around curved stack geometry, sun angle and limited deck space.",
+      "International Paper, Riegelwood Mill, NC: TRS and O2 CEMS RATAs on a lime kiln and a recovery boiler at a kraft pulp mill.",
+      "WestRock, West Point Mill, VA: multi-unit isokinetic testing for particulate and gases. Nutrien, Aurora Phosphate Mine, NC: emissions stack testing.",
+      "SunCoke Energy, Haverhill and Middletown, OH: long-term CEMS programs with daily remote monitoring, quarterly EPA reporting and annual SO2 RATAs.",
+      "Field QA/QC, chain of custody and data reduction for compliance reports to state and federal regulators."
+    ],
+    tools: ["EPA Methods 5, 202 and 9", "Isokinetic sampling", "CEMS RATA", "QA/QC", "HUET and GWO offshore training"],
+    links: []
+  },
+  {
+    id: "salamander-liver-melanin",
+    semester: "pre",
+    title: "Seasonal liver pigment in a lungless salamander",
+    status: "complete",
+    themes: ["Ecology"],
+    summary: "Tested whether liver melanin in the southern gray-cheeked salamander, Plethodon metcalfi, tracks the seasons or metabolic rate, using animals collected in fall, winter and spring in Pisgah National Forest, NC.",
+    role: "BIOL 395, Riddell Ecophysiology Lab, UNC Chapel Hill, Spring 2025",
+    details: [
+      "Imaged H&E-stained liver sections at 10x and quantified pigmented area with a custom ImageJ batch plugin: calibrated, 8-bit, fixed threshold and particle analysis, with one CSV per slide.",
+      "Joined the pigment data to the lab's flow-through respirometry and fit a linear model in R with Type II ANOVA.",
+      "Results and the full paper are held until the lab publishes its data."
+    ],
+    tools: ["Histology", "ImageJ", "R", "Linear models", "Type II ANOVA"],
+    links: []
+  },
+  {
+    id: "ecosystem-model",
+    semester: "pre",
+    title: "Seals, salmon and a trophic cascade in Lake Saimaa",
+    status: "complete",
+    themes: ["Ecology"],
+    summary: "An Ecopath with Ecosim food web model of Lake Saimaa, Finland, built to test whether conservation-driven growth of the endangered Saimaa ringed seal would set off a trophic cascade.",
+    result: "Quadrupling seal biomass over 20 years cut landlocked salmon biomass by about half, lowered vendace, grayling and perch, and let roach, ruffe and bleak rise 2 to 9%.",
+    role: "EMES 515, UNC Chapel Hill, Spring 2025",
+    details: [
+      "Built a 15-group model, from phytoplankton and detritus up to the seal, with a diet matrix drawn from published seal and fish diet studies.",
+      "Forced seal biomass from 0.027 to 0.108 t/km² over 20 years and ran the system for 100 years against a baseline."
+    ],
+    tools: ["Ecopath with Ecosim", "Food web modeling", "Diet matrix", "Literature synthesis"],
+    images: [
+      { src: "files/saimaa-4x-seals.png", alt: "Line chart of relative biomass over 100 years for seal prey under a 4x seal scenario: salmon falls to about 0.49, vendace, grayling and perch decline, roach, ruffe and bleak rise slightly.", caption: "Relative biomass of seal prey in the 4x seal scenario." }
+    ],
+    links: [{ label: "Case study slides (PDF)", url: "files/Miller-2025-Lake-Saimaa-case-study.pdf" }]
+  },
+  {
+    id: "pfas-lca",
+    semester: "pre",
+    title: "Life cycle assessment of a PFAS removal resin",
+    status: "complete",
+    themes: ["Life cycle assessment"],
+    summary: "A cradle-to-grave life cycle assessment of Sorbenta's new ion exchange (IEX) resin for removing PFAS from water, compared with granular activated carbon (GAC). Senior capstone with a five-person team.",
+    result: "The resin had a greater environmental impact than GAC, driven by a very high ozone depletion score, while GAC scored lower across impact categories. That ran against earlier published LCAs and pointed Sorbenta to ozone depletion as the impact to cut.",
+    role: "ENEC 698 Capstone, UNC Chapel Hill, Aug to Dec 2024",
+    details: [
+      "Set the goal and scope: a 1 kg functional unit and a five-stage system boundary covering raw materials, manufacturing, assembly, use and end of life.",
+      "Built a proxy inventory from published styrene-divinylbenzene resin syntheses, since Sorbenta's chemistry is proprietary, and matched each input to the PEF 3.1 and ELCD databases.",
+      "Modeled incineration and regeneration scenarios for the resin, plus a hard-coal GAC system for comparison: 5.95 kg CO2e and 47.7 MJ of fossil fuel use per kg of GAC.",
+      "Moved the model from SimaPro to OpenLCA, combining free databases in place of ecoinvent.",
+      "Worked with Sorbenta and NC PURE researchers on inputs, and ran the timeline as a Gantt plan in ClickUp."
+    ],
+    tools: ["OpenLCA", "SimaPro", "PEF 3.1 and ELCD databases", "ISO LCA standards", "Gantt planning"],
+    images: [
+      { src: "files/pfas-impacts-all-scenarios.jpg", alt: "Slide with a bar chart comparing normalized life cycle impacts of IEX resin regeneration and GAC regeneration across 18 impact categories. IEX is higher in most, including a large ozone depletion bar; GAC is higher only for minerals and metals use.", caption: "Normalized impacts of IEX resin regeneration against GAC regeneration." }
+    ],
+    links: [{ label: "Final presentation (PDF)", url: "files/Miller-2024-PFAS-resin-LCA.pdf" }]
+  },
+  {
+    id: "giant-salamander-habitat",
+    semester: "pre",
+    title: "Giant salamander habitat under climate change",
+    status: "complete",
+    themes: ["Ecology", "GIS and tools"],
+    summary: "A GIS habitat model for the Japanese giant salamander, Andrias japonicus, and a projection of how much of that habitat stays within the species' 25 °C thermal limit after 2100.",
+    result: "After 2100, only 4% of today's habitat stays within the salamander's summer temperature limit, concentrated in the mountains around Takayama.",
+    role: "Group project with two classmates, UNC Chapel Hill, Fall 2024",
+    details: [
+      "Combined the IUCN range, JAXA's 10 m land-use map, GTOPO30 elevation and Met Office temperature projections in ArcGIS.",
+      "Kept water and wetland cells between 180 and 1,350 m inside the species' range, then buffered them 15 m to take in nesting banks.",
+      "Clipped the habitat to areas where projected summer temperatures stay at or below 25 °C to find the climate refuges that remain.",
+      "Flooding, prey loss and fragmentation are not modeled, so the real loss is likely larger."
+    ],
+    tools: ["ArcGIS", "Raster analysis", "Habitat suitability", "Climate projections"],
+    images: [
+      { src: "files/jgs-niche-map.jpg", alt: "Map of western and central Japan with thin green threads of salamander stream habitat, and an inset of dense habitat near Gifu.", caption: "Modeled current habitat (green), with a close-up near Gifu." },
+      { src: "files/jgs-2100-map.jpg", alt: "Map of central Japan where the only remaining habitat is a small yellow cluster of streams around Takayama.", caption: "Habitat left within the 25 °C limit after 2100 (yellow), near Takayama." }
+    ],
+    links: [{ label: "Presentation slides (PDF)", url: "files/Miller-2024-Japanese-giant-salamander-habitat.pdf" }]
+  },
+  {
+    id: "otago-uv",
+    semester: "pre",
+    title: "UV, canopy cover and a New Zealand shrub",
+    status: "complete",
+    themes: ["Ecology"],
+    summary: "A week of fieldwork in Te Ākau Tai Toka (the Catlins) testing whether Coprosma rotundifolia, a native New Zealand shrub, turns its leaves purple with anthocyanins to shield itself from UV where the canopy opens up.",
+    result: "The share of purple leaves fell steeply as canopy cover rose (binomial GLM, p = 0.00044; likelihood ratio test, p = 1.3 × 10⁻⁶), while purple and green leaves photosynthesized equally well (p = 0.12).",
+    role: "ECOL 313, University of Otago, Feb to Jun 2024",
+    details: [
+      "Laid out four 250 m transects, two under bush and two along the bush edge, and sampled 200 leaves from 20 plants with randomized branch, subbranch and leaf selection. Mapped the transects myself.",
+      "Confirmed at 47 sites that canopy cover cuts both UVA (p = 2.0 × 10⁻⁶) and UVB (p = 2.6 × 10⁻⁵).",
+      "Measured the purple share of every leaf by pixel count in Photoshop against a 1 cm grid, then modeled the proportion of purple leaves per plant in R.",
+      "Ran PAM fluorometry on 14 purple and 14 green leaves, three readings each, and a five-day leaf damage test. Damage triggered no anthocyanin, pointing to light as the cue."
+    ],
+    tools: ["Field transects", "UVA and UVB meters", "PAM fluorometry", "Image analysis", "R", "Binomial GLM", "GIS"],
+    images: [
+      { src: "files/coprosma-purple-vs-canopy.png", alt: "Scatter plot with a fitted logistic curve: the proportion of purple leaves per plant falls from about 0.9 at 10% canopy cover to near zero above 75%.", caption: "Proportion of purple leaves per plant against canopy cover, with binomial fit." },
+      { src: "files/coprosma-transects-map.jpg", alt: "Satellite map of Tautuku Bay with four short colored transect lines in the forest and the camp marked near the beach.", caption: "My map of the four transects and camp at Tautuku, the Catlins." }
+    ],
+    links: [{ label: "Read the report (PDF)", url: "files/Miller-2024-Coprosma-UV-anthocyanin.pdf" }]
+  },
+  {
+    id: "otago-thermal",
+    semester: "pre",
+    title: "Heat waves, cold snaps and mealworm beetles",
+    status: "complete",
+    themes: ["Ecology"],
+    summary: "A lab experiment on 120 mealworm beetles, Tenebrio molitor, testing whether a heat wave followed by a cold snap hurts recovery more than either stress alone.",
+    result: "Every stress treatment slowed recovery, and a single heat wave hit hardest (p < 0.05). Back-to-back heat and cold was no worse than heat alone, so the predicted synergy did not appear.",
+    role: "ZOOL 313, University of Otago, Feb to Jun 2024",
+    details: [
+      "Simulated heat waves as five days at 30 °C and cold snaps as two hours at 4 °C, with a 24 °C control, in five replicates of four beetles per treatment.",
+      "Tracked each beetle's position every 30 seconds for 20 minutes in a 54 cm arena with flour at the far end, as a measure of recovery and food seeking.",
+      "Analyzed movement and mortality with quasibinomial GLMs in R. Deaths clustered in the heat wave treatments."
+    ],
+    tools: ["Experimental design", "Behavioral assays", "R", "Quasibinomial GLM"],
+    links: [{ label: "Read the report (PDF)", url: "files/Miller-2024-Tenebrio-thermal-stress.pdf" }]
+  },
+  {
+    id: "geog370",
+    semester: "pre",
+    title: "GIS coursework site, UNC GEOG 370",
+    status: "complete",
+    themes: ["GIS and tools"],
+    summary: "Ten GIS assignments and three exams, published as a small website for UNC's GEOG 370.",
+    role: "Student, UNC Chapel Hill",
+    details: ["Fall 2023. The first GIS work in a line that leads to the CM Magnet Stack."],
+    tools: ["ArcGIS", "HTML"],
+    links: [{ label: "Course repository", url: "https://github.com/Z-Miller-0/GEOG370" }]
+  }
+];
+
+const EXPERIENCE = [
+  { when: "Oct 2026 to now", title: "Research Assistant, Critical Minerals", org: "Transdisciplinary Environments Lab, Duke University", text: "Writing a literature review on global mining deregulation and governance reform, mapping the NdFeB magnet supply chain and supporting grant writing for the lab's critical minerals program." },
+  { when: "Aug 2026 to May 2028", title: "Master of Environmental Management", org: "Nicholas School of the Environment, Duke University", text: "Concentrations in Terrestrial and Freshwater Ecosystems and in Business and the Environment." },
+  { when: "Jun 2025 to Jun 2026", title: "Air Quality Scientist", org: "AECOM, multi-state field assignments", text: "EPA source testing and CEMS compliance work at pulp and paper, coke, phosphate and offshore energy facilities across the Eastern and Central U.S. Prepared site health and safety plans and coordinated test windows with plant staff and regulators." },
+  { when: "Jul 2024 to Jun 2025", title: "Lab Assistant, Peifer Lab", org: "Department of Biology, UNC Chapel Hill", text: "Prepared samples, maintained and calibrated lab equipment, and supported experimental design and execution." },
+  { when: "Feb to Jun 2024", title: "Study abroad research semester", org: "University of Otago, Dunedin, New Zealand", text: "Field and lab research in ECOL 313 and ZOOL 313: UV stress in a native shrub in the Catlins, and thermal stress in beetles." },
+  { when: "2021 to May 2025", title: "B.S. Environmental Science and B.A. Biology", org: "University of North Carolina at Chapel Hill", text: "Ecology and Natural Resources track. Dean's List, 2023 to 2024." },
+  { when: "Jun 2022 to May 2025", title: "Co-founder and VP of Social and Development", org: "Epsilon Eta Environmental Honors Fraternity, UNC", text: "Re-established UNC's chapter. Led recruitment, professional development workshops and a speaker series, and supported member participation in UNC's 2023 Clean Tech Summit." }
+];
+
+const SKILLS = [
+  { group: "Geospatial", items: ["ArcGIS Pro", "QGIS", "arcpy", "Spatial analysis", "Map layouts"] },
+  { group: "Data and modeling", items: ["R", "OpenLCA and SimaPro", "Ecopath with Ecosim", "ImageJ", "Statistics", "Data visualization"] },
+  { group: "Business and finance", items: ["DCF modeling", "Trading comparables", "WACC", "ESG benchmarking"] },
+  { group: "Supply chains and policy", items: ["Critical minerals", "Supply chain mapping", "Policy review", "Grant writing"] },
+  { group: "Field and regulatory", items: ["EPA Methods 5, 202 and 9", "Isokinetic sampling", "CEMS and RATA", "QA/QC", "PAM fluorometry"] },
+  { group: "Certifications", items: ["OSHA 40-hour HAZWOPER", "HUET with CA-EBS", "GWO Basic Safety Training"] },
+  { group: "Code", items: ["Python", "HTML and CSS", "Git and GitHub"] }
+];
+
+/* =====================================================================
+   SITE LOGIC. No need to edit below this line.
+   ===================================================================== */
+
+const $ = (s, el = document) => el.querySelector(s);
+const root = document.documentElement;
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const STATUS_LABEL = { progress: "In progress", complete: "Complete", planned: "Planned" };
+const MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+const today = new Date();
+const isExternal = (url) => /^https?:/.test(url);
+const pad2 = (n) => String(n).padStart(2, "0");
+const fxOn = () => root.getAttribute("data-fx") !== "off" && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function semState(s) {
+  const start = new Date(s.start + "T00:00:00"), end = new Date(s.end + "T23:59:59");
+  if (today < start) return "upcoming";
+  if (today > end) return "past";
+  return "current";
+}
+const ageLabel = (iso) => iso.slice(0, 4) + "." + iso.slice(5, 7);
+const semOf = (p) => SEMESTERS.find((s) => s.id === p.semester);
+// Projects in display order: used for serials and for previous and next in the dialog.
+const ordered = () => SEMESTERS.flatMap((s) => PROJECTS.filter((p) => p.semester === s.id));
+const prj = (p) => "PRJ." + pad2(ordered().indexOf(p) + 1);
+const serial = (p) => prj(p) + " // " + p.semester.toUpperCase();
+function revCode(str) {
+  const m = /([a-z]+)\s+(\d{4})/i.exec(str);
+  const i = m ? MONTH_NAMES.indexOf(m[1].toLowerCase()) : -1;
+  return i < 0 ? str : m[2] + "." + pad2(i + 1);
+}
+
+const state = { semester: "all", theme: "all" };
+let deposited = false;
+
+function renderStrata() {
+  const el = $("#strata"), n = SEMESTERS.length;
+  el.classList.toggle("deposit", !deposited);
+  el.innerHTML = SEMESTERS.map((s, i) => {
+    const st = semState(s), up = st === "upcoming";
+    const cnt = PROJECTS.filter((p) => p.semester === s.id).length;
+    const h = up ? 40 : 56 + Math.min(cnt, 6) * 9;
+    const count = up ? "Not yet deposited" : cnt ? `${cnt} item${cnt > 1 ? "s" : ""}` : "No items yet";
+    let now = "";
+    if (st === "current") {
+      const a = new Date(s.start + "T00:00:00"), b = new Date(s.end + "T23:59:59");
+      const f = Math.min(0.8, Math.max(0.3, (today - a) / (b - a)));
+      now = `<span class="now" style="bottom:${(f * 100).toFixed(1)}%">&#9661; NOW</span>`;
+    }
+    const top = i === 0 ? `<span class="age-top">${ageLabel(s.end)}</span>` : "";
+    const base = s.id === "pre" ? s.start.slice(0, 4) : ageLabel(s.start);
+    return `<div class="stratum" style="--k:${n - 1 - i}">
+      <div class="age" aria-hidden="true">${top}${now}<span class="age-base">${base}</span></div>
+      <button type="button" class="layer litho ${s.pattern} is-${st}${s.id === "pre" ? " unconf" : ""}" style="min-height:${h}px" data-sem="${s.id}" aria-pressed="${state.semester === s.id}">
+        <span class="l-text"><span class="l-name">${esc(s.name)}</span><span class="l-sub">${esc(s.sub)}</span>${st === "current" ? '<span class="sr-only">, current semester</span>' : ""}</span>
+        <span class="l-count">${count}</span>
+      </button>
+    </div>`;
+  }).join("");
+  deposited = true;
+  el.querySelectorAll(".layer").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.sem;
+    state.semester = state.semester === id ? "all" : id;
+    renderAll();
+    $("#work").scrollIntoView();
+  }));
+}
+
+function chip(label, pressed, onClick) {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip"; b.textContent = label;
+  b.setAttribute("aria-pressed", pressed);
+  b.addEventListener("click", onClick);
+  return b;
+}
+
+function renderFilters() {
+  const row = $("#theme-filter");
+  row.querySelectorAll(".chip").forEach((c) => c.remove());
+  row.append(chip("All", state.theme === "all", () => { state.theme = "all"; renderAll(); }));
+  THEMES.filter((t) => PROJECTS.some((p) => p.themes.includes(t))).forEach((t) =>
+    row.append(chip(t, state.theme === t, () => { state.theme = t; renderAll(); })));
+  const box = $("#sem-state");
+  if (state.semester === "all") { box.hidden = true; box.innerHTML = ""; return; }
+  const s = SEMESTERS.find((x) => x.id === state.semester);
+  box.innerHTML = `<span class="label">Semester</span><button type="button" class="chip pill" id="sem-clear" aria-label="Clear the ${esc(s.name)} filter">${esc(s.name)} <span aria-hidden="true">&times;</span></button>`;
+  box.hidden = false;
+  $("#sem-clear").addEventListener("click", () => { state.semester = "all"; renderAll(); });
+}
+
+const tagList = (list) => `<div class="tags">${list.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
+const statusTag = (p) => `<span class="status s-${p.status}">${STATUS_LABEL[p.status]}</span>`;
+const cardMeta = (p) => `<div class="card-meta"><span class="micro" aria-hidden="true">${esc(serial(p))}</span>${statusTag(p)}</div>`;
+
+function card(p) {
+  return `<article class="card cut s-${p.status}">
+    ${cardMeta(p)}
+    <h4><button type="button" class="card-open" data-id="${p.id}" aria-haspopup="dialog">${esc(p.title)}</button></h4>
+    <p>${esc(p.summary)}</p>
+    ${tagList(p.themes)}
+    <span class="more" aria-hidden="true">Details &gt;&gt;</span>
+  </article>`;
+}
+
+function featureCard(p) {
+  const img = p.images && p.images[0];
+  let media = "";
+  if (img) media = `<div class="f-media"><img src="${esc(img.src)}" alt="${esc(img.alt)}" width="1400" height="994" decoding="async"></div>`;
+  else if (p.stat) media = `<div class="f-media f-stat scan"><span class="micro" aria-hidden="true">Readout // ${esc(p.id)}</span><span class="f-num">${esc(p.stat.value)}</span><span class="f-lab">${esc(p.stat.label)}</span></div>`;
+  return `<article class="card cut feature s-${p.status}">${media}
+    <div class="f-body">
+      ${cardMeta(p)}
+      <h3><button type="button" class="card-open" data-id="${p.id}" aria-haspopup="dialog">${esc(p.title)}</button></h3>
+      <p>${esc(p.summary)}</p>
+      ${p.result ? `<div class="f-result"><span class="label">Key result</span><p>${esc(p.result)}</p></div>` : ""}
+      ${tagList(p.themes)}
+      <span class="more" aria-hidden="true">Details &gt;&gt;</span>
+    </div>
+  </article>`;
+}
+
+const emptyBox = (code, text) => `<div class="empty"><span class="label">${code}</span><p>${text}</p></div>`;
+
+function renderGroups() {
+  const showFeat = state.semester === "all" && state.theme === "all";
+  $("#featured").hidden = !showFeat;
+  $("#featured-cards").innerHTML = showFeat ? PROJECTS.filter((p) => p.featured).map(featureCard).join("") : "";
+  const out = [];
+  SEMESTERS.forEach((s) => {
+    if (state.semester !== "all" && state.semester !== s.id) return;
+    const st = semState(s);
+    const items = PROJECTS.filter((p) => p.semester === s.id
+      && (state.theme === "all" || p.themes.includes(state.theme))
+      && !(showFeat && p.featured));
+    if (!items.length && state.semester === "all") return;
+    out.push(`<div class="sem-group">
+      <div class="band litho ${s.pattern} is-${st}" aria-hidden="true"></div>
+      <div class="sem-meta">
+        <h3>${esc(s.name)}</h3>
+        <span class="label">${esc(s.sub)}${st === "current" ? " // In progress" : ""}</span>
+        ${s.courses.length ? `<ul class="courses">${s.courses.map((c) => `<li><span class="course">${esc(c.code || c)}</span>${c.name ? `<span class="course-name">${esc(c.name)}</span>` : ""}</li>`).join("")}</ul>` : ""}
+      </div>
+      ${items.length ? `<div class="cards">${items.map(card).join("")}</div>` : st === "upcoming"
+        ? emptyBox("Not yet deposited", "This semester has not started yet. Work will appear here as it happens.")
+        : emptyBox("No signal in sector", "Nothing in this semester matches the theme filter.")}
+    </div>`);
+  });
+  $("#groups").innerHTML = out.length ? out.join("") : emptyBox("No signal // 0 matches", 'No work matches these filters. Try "All".');
+  $("#work").querySelectorAll(".card-open").forEach((b) => b.addEventListener("click", () => openProject(b.dataset.id)));
+}
+
+function openProject(id) {
+  const list = ordered(), i = list.findIndex((x) => x.id === id);
+  if (i < 0) return;
+  const p = list[i], s = semOf(p), prev = list[i - 1], next = list[i + 1];
+  const link = (l) => `<a class="btn" href="${esc(l.url)}"${isExternal(l.url) || /\.html$/.test(l.url) ? ' target="_blank" rel="noopener"' : ""}>${esc(l.label)}</a>`;
+  const dlg = $("#dlg");
+  dlg.className = "s-" + p.status;
+  $("#dlg-body").innerHTML = `
+    <div class="dlg-top">
+      <div>
+        <div class="label dlg-eyebrow">${esc(s ? s.name : "")}<span aria-hidden="true"> // ${prj(p)}</span></div>
+        <h3 id="dlg-title">${esc(p.title)}</h3>
+        ${p.role ? `<p class="dlg-role">${esc(p.role)}</p>` : ""}
+      </div>
+      <button type="button" class="close" id="dlg-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="meta">${statusTag(p)}${p.themes.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+    <p class="dlg-summary">${esc(p.summary)}</p>
+    ${p.result ? `<div class="result"><span class="label">Key result</span><p>${esc(p.result)}</p></div>` : ""}
+    ${p.links.length ? `<div class="links">${p.links.map(link).join("")}</div>` : ""}
+    ${p.images && p.images.length ? `<div class="figs">${p.images.map((im) => `<figure><img src="${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy" decoding="async">${im.caption ? `<figcaption>${esc(im.caption)}</figcaption>` : ""}</figure>`).join("")}</div>` : ""}
+    ${p.details.length ? `<h4 class="label">What it involved</h4><ul>${p.details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
+    ${p.tools.length ? `<h4 class="label">Methods and tools</h4>${tagList(p.tools)}` : ""}
+    <div class="dlg-foot">
+      <button type="button" class="btn" id="dlg-copy">Copy link</button>
+      <div class="dlg-nav">
+        ${prev ? `<button type="button" class="btn" data-go="${prev.id}" title="${esc(prev.title)}"><span class="chev" aria-hidden="true">&lt;&lt;</span> Previous</button>` : ""}
+        ${next ? `<button type="button" class="btn" data-go="${next.id}" title="${esc(next.title)}">Next <span class="chev" aria-hidden="true">&gt;&gt;</span></button>` : ""}
+      </div>
+    </div>`;
+  $("#dlg-close").addEventListener("click", () => dlg.close());
+  $("#dlg-body").querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => openProject(b.dataset.go)));
+  $("#dlg-copy").addEventListener("click", (e) => {
+    const b = e.currentTarget, url = location.href.split("#")[0] + "#" + p.id;
+    const fallback = () => { const f = document.createElement("input"); f.className = "copy-field"; f.readOnly = true; f.value = url; f.setAttribute("aria-label", "Link to this project"); b.replaceWith(f); f.select(); };
+    try {
+      navigator.clipboard.writeText(url).then(() => { b.textContent = "Link copied"; setTimeout(() => { b.textContent = "Copy link"; }, 2200); }, fallback);
+    } catch (err) { fallback(); }
+  });
+  if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0;
+  try { history.replaceState(null, "", "#" + p.id); } catch (e) {}
+}
+
+$("#dlg").addEventListener("click", (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+$("#dlg").addEventListener("close", () => { try { history.replaceState(null, "", "#work"); } catch (e) {} });
+
+function renderTimeline() {
+  $("#timeline").innerHTML = EXPERIENCE.map((r) => `<div class="role">
+    <div class="when label">${esc(r.when)}</div>
+    <div><h3>${esc(r.title)}</h3><div class="org">${esc(r.org)}</div><p>${esc(r.text)}</p></div>
+  </div>`).join("");
+}
+
+function renderSkills() {
+  $("#skills").innerHTML = SKILLS.map((g) => `<div class="spec-row"><h3 class="label">${esc(g.group)}</h3><ul>${g.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
+}
+
+function renderAll() { renderStrata(); renderFilters(); renderGroups(); }
+
+renderAll(); renderTimeline(); renderSkills();
+$("#seeking-text").textContent = SEEKING;
+$("#home-base").textContent = HOME_BASE;
+// Personal email is assembled here so simple scrapers don't find it in the page source.
+const personalEmail = ["zvckam", "gmail.com"].join("@");
+$("#email-personal").innerHTML = `<br><a href="mailto:${personalEmail}">${personalEmail}</a> (personal)`;
+$("#year").textContent = today.getFullYear();
+$("#updated").textContent = "Last updated " + LAST_UPDATED;
+$("#sys-right").textContent = "Rev " + revCode(LAST_UPDATED) + " // Base " + HOME_BASE;
+
+/* Theme: Dark (default), Paper, or Auto (follows the system). Remembered per browser. */
+const THEME_ORDER = ["dark", "paper", "auto"], THEME_NAME = { dark: "Dark", paper: "Paper", auto: "Auto" };
+const themeBtn = $("#theme-btn");
+function setTheme(t, save) {
+  root.setAttribute("data-theme", t);
+  themeBtn.querySelector("span").textContent = THEME_NAME[t];
+  if (save) try { localStorage.setItem("theme", t); } catch (e) {}
+}
+setTheme(THEME_ORDER.includes(root.getAttribute("data-theme")) ? root.getAttribute("data-theme") : "dark", false);
+themeBtn.addEventListener("click", () => {
+  const t = THEME_ORDER[(THEME_ORDER.indexOf(root.getAttribute("data-theme")) + 1) % THEME_ORDER.length];
+  setTheme(t, true);
+});
+
+/* Effects: turns off scanlines, glitch, the headline scramble and reveal animations. */
+const fxBtn = $("#fx-btn");
+function setFx(on, save) {
+  root.setAttribute("data-fx", on ? "on" : "off");
+  fxBtn.setAttribute("aria-pressed", on);
+  fxBtn.querySelector("span").textContent = on ? "On" : "Off";
+  if (save) try { localStorage.setItem("fx", on ? "on" : "off"); } catch (e) {}
+}
+setFx(root.getAttribute("data-fx") !== "off", false);
+fxBtn.addEventListener("click", () => setFx(root.getAttribute("data-fx") === "off", true));
+
+/* Highlight the nav link for the section in view, and draw each section's header rule once. */
+const navLinks = [...document.querySelectorAll(".site-head nav a")];
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+    if (!en.isIntersecting) return;
+    navLinks.forEach((a) => {
+      const on = a.getAttribute("href") === "#" + en.target.id;
+      a.classList.toggle("active", on);
+      if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  ["work", "experience", "about", "contact"].forEach((id) => io.observe(document.getElementById(id)));
+  const ro = new IntersectionObserver((entries) => entries.forEach((en) => {
+    if (en.isIntersecting) { en.target.classList.add("in"); ro.unobserve(en.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".sec-head").forEach((el) => ro.observe(el));
+} else {
+  document.querySelectorAll(".sec-head").forEach((el) => el.classList.add("in"));
+}
+
+/* R6 text scramble: the one cinematic moment, on the hero name, once per load. */
+const GLYPHS = "ABCDEFGHJKLMNPRSTUVXYZ0123456789/#<>";
+function scramble(el, ms) {
+  const final = el.textContent, t0 = performance.now();
+  let done = false;
+  const finish = () => { done = true; el.textContent = final; };
+  (function tick() {
+    if (done) return;
+    const p = Math.min((performance.now() - t0) / ms, 1), n = Math.floor(p * final.length);
+    if (p >= 1) return finish();
+    el.textContent = final.slice(0, n) + [...final.slice(n)].map((c) => c === " " ? c : GLYPHS[Math.random() * GLYPHS.length | 0]).join("");
+    requestAnimationFrame(tick);
+  })();
+  setTimeout(finish, ms + 150); // never leave it scrambled if frames are throttled
+}
+if (fxOn()) document.querySelectorAll("#hero-name span").forEach((el, i) => setTimeout(() => scramble(el, 450), i * 120));
+
+function routeHash() {
+  const h = location.hash.slice(1);
+  if (h && PROJECTS.some((p) => p.id === h)) openProject(h);
+}
+routeHash();
+window.addEventListener("hashchange", routeHash);
+</script>
+</body>
+</html>
